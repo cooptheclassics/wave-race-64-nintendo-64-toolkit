@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "wave-race-64-nintendo-64-toolkit",
+  "name": "Wave Race 64 Co-op Kit",
+  "system": "Nintendo 64",
+  "edition": "USA v1.0",
+  "mode": "2-4 players race jet skis together",
+  "requirements": "Wave Race 64 USA v1.0 ROM, Nintendo 64 emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/wave-race-64-nintendo-64-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
